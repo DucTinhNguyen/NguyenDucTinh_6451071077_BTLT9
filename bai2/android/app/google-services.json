@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787387463680",
+    "project_id": "bai2-d93e1",
+    "storage_bucket": "bai2-d93e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787387463680:android:f3c989aa084b51805240e5",
+        "android_client_info": {
+          "package_name": "com.tinh.bai2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtGnyWwMJ5WH0x3GQYZV3NJZ2XXL6WjUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
